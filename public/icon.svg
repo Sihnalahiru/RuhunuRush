@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#0E3B43"/>
+  <circle cx="256" cy="212" r="118" fill="#F2A900"/>
+  <path d="M96 322c44-24 92-24 136 0s92 24 136 0 40-14 48-10v104c0 24-20 44-44 44H140c-24 0-44-20-44-44V322z" fill="#159895"/>
+  <!-- Stylized Tuk-Tuk Silhouette -->
+  <g transform="translate(118, 178)">
+    <path d="M40 78 C40 34, 72 16, 134 16 C188 16, 224 44, 232 90 L240 132 L26 132 L34 90 Z" fill="#E85D26"/>
+    <path d="M54 68 C54 44, 80 34, 132 34 C172 34, 198 50, 206 82 L54 82 Z" fill="#FFF7E6"/>
+    <rect x="44" y="102" width="184" height="16" rx="8" fill="#F2A900"/>
+    <rect x="218" y="96" width="22" height="20" rx="6" fill="#FFF7E6"/>
+    <circle cx="80" cy="140" r="24" fill="#142429"/>
+    <circle cx="80" cy="140" r="10" fill="#F6F2E9"/>
+    <circle cx="198" cy="140" r="24" fill="#142429"/>
+    <circle cx="198" cy="140" r="10" fill="#F6F2E9"/>
+  </g>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "name": "Ruhuna Rush",
+  "description": "A vibrant Sri Lanka Down South mobile arcade game featuring Tuk-Tuk coastal racing, authentic local food power-ups (Kottu, Rice & Curry, Thambili), six playable coastal mini-games, and full Sinhala & English support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
